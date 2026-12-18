@@ -1,0 +1,14 @@
+{
+  "modele_retenu": "Gradient boosting",
+  "mae_model": 3.2984313973147743,
+  "mae_baseline_moyenne_glissante": 3.4955591836734694,
+  "gain_pct": 5.639377736169071,
+  "residual_std": 4.14395488225249,
+  "n_train": 71000,
+  "n_test": 17500,
+  "comparaison": {
+    "Ridge": 3.362837137432301,
+    "Foret aleatoire": 3.422580219727891,
+    "Gradient boosting": 3.2984313973147743
+  }
+}
